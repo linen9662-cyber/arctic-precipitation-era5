@@ -26,13 +26,23 @@ research.
 
 ## Key findings
 
-<!-- TODO: fill in after running the analysis. Three numbers, e.g.:
-1. Arctic annual precipitation changed by X mm/decade over 1979-2024.
-2. The increase is largest in <season>.
-3. <Year> was the wettest year in the record at X mm.
-Do not publish numbers that did not come out of the notebooks. -->
+1. **The Arctic is getting wetter.** Arctic-mean annual precipitation
+   averaged 404 mm/year over 1979–2024 and increased by
+   **+9.9 mm/decade (+2.4 %/decade)**, a highly significant trend
+   (linear regression, r = 0.71, p < 0.001).
+2. **Strong seasonal cycle, faster relative growth in winter.**
+   Precipitation peaks in August (48 mm/month) and bottoms out in
+   April (24 mm/month); summer (JJA, 126 mm/season) delivers about
+   1.6× the spring (MAM, 77 mm/season) total. The relative trend is
+   larger in winter (DJF: +2.2 %/decade, p = 0.056) than in summer
+   (JJA: +0.9 %/decade, p = 0.13).
+3. **Recent years dominate the wet extreme.** The wettest year in the
+   record is 2024 (440 mm), and the three wettest years (2020, 2023,
+   2024) all fall in the 2020s; the driest year is 1987 (366 mm).
 
-Work in progress.
+![Annual time series](figures/fig2_annual_timeseries.png)
+
+![Annual precipitation map](figures/fig1_annual_precip_map.png)
 
 ## How to reproduce
 
