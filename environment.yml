@@ -1,0 +1,14 @@
+name: arctic-precip
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - xarray
+  - netCDF4
+  - pandas
+  - numpy
+  - matplotlib
+  - cartopy
+  - cdsapi
+  - jupyter
