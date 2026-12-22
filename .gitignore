@@ -1,0 +1,12 @@
+# Raw downloads are large and reproducible from the CDS API
+data/raw/*
+!data/raw/.gitkeep
+# Notebook checkpoints
+.ipynb_checkpoints/
+__pycache__/
+
+
+
+
+
+
